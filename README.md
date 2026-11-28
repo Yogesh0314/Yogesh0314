@@ -118,7 +118,7 @@ Full-stack developer and Computer Science & Engineering undergraduate at **KIT C
   - Fault-tolerant AI pipeline: validates JSON output, retries transient failures, switches to lighter models upon quota exhaustion, and fails over to OpenRouter.
   - Built-in ATS score engine matching PDF resumes with target job descriptions across skill vectors.
   - Multi-stage Docker build, non-root backend security container, and Docker Compose with NGINX reverse proxy.
-- **Links:** [Repository](https://github.com/Yogesh0314/interview) • [Portfolio Demo](https://my-portfolio-sigma-six-cjmkuwjvzn.vercel.app/)
+- **Links:** [Repository](https://github.com/Yogesh0314/interview) • [Live Demo](https://interview-two-silk.vercel.app/)
 
 ---
 
