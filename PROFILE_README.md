@@ -88,8 +88,6 @@ Full-stack developer and Computer Science & Engineering undergraduate at **KIT C
 <p align="left">
   <img src="https://img.shields.io/badge/Google_Gemini_API-8E75C2?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
   <img src="https://img.shields.io/badge/OpenRouter-000000?style=flat&logo=openai&logoColor=white" alt="OpenRouter" />
-  <img src="https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat&logo=yolo&logoColor=black" alt="YOLOv8" />
   <img src="https://img.shields.io/badge/PDF_Parsing-FF0000?style=flat&logo=adobeacrobatreader&logoColor=white" alt="PDF Parsing" />
 </p>
 
@@ -131,17 +129,6 @@ Full-stack developer and Computer Science & Engineering undergraduate at **KIT C
   - Indexed MongoDB schemas with relational references for fast search, duplicate application prevention, and state tracking.
   - Secure authentication with bcrypt password hashing and httpOnly cookie sessions; deployed on Render with unified production serving.
 - **Links:** [Repository](https://github.com/Yogesh0314/SeekerScope)
-
----
-
-### [AI-Based Traffic Control System](https://github.com/Yogesh0314/AI-Based-Tra-ic-Control-System)
-> Intelligent computer vision engine using deep learning to calculate multi-lane vehicle density and dynamically adapt traffic signal durations.
-- **Tech Stack:** Python, YOLOv8, OpenCV, PyTorch, Flask
-- **Key Features & Impact:**
-  - Real-time vehicle detection and density calculation across multi-lane camera feeds using fine-tuned YOLOv8 models.
-  - Dynamic signal timing algorithm that replaces static timers, allocating green lights proportional to live queue lengths.
-  - Integrated Flask backend streaming processed video telemetry and queue analytics.
-- **Links:** [Repository](https://github.com/Yogesh0314/AI-Based-Tra-ic-Control-System)
 
 ---
 
@@ -196,9 +183,3 @@ I am actively open to **Full-Stack Developer internships and full-time opportuni
 - 💼 **LinkedIn:** [linkedin.com/in/yogesh0314](https://www.linkedin.com/in/yogesh0314/)
 - 💻 **LeetCode:** [leetcode.com/u/yogesh0314](https://leetcode.com/u/yogesh0314/)
 - 📧 **Email:** [patilyogesh7103@gmail.com](mailto:patilyogesh7103@gmail.com)
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Yogesh0314&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
