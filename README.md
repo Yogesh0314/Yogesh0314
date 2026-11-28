@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Yogesh+Patil+%F0%9F%91%8B;Full-Stack+Developer+(MERN);Problem+Solver+(480%2B+DSA+Solved);Building+Scalable+Cloud+%26+AI+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Yogesh+Patil+%F0%9F%91%8B;Full-Stack+Developer+(MERN);Problem+Solver+(480%2B+DSA+Solved);Building+Scalable+Cloud+%26+AI+Systems" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -112,6 +112,7 @@ Full-stack developer and Computer Science & Engineering undergraduate at **KIT C
 ### [InterviewAI – AI Mock Interview & ATS Analysis Platform](https://github.com/Yogesh0314/interview)
 > Full-stack AI interviewing platform with dynamic 8-phase adaptive questions, dual-provider model fallback, automated scoring, and ATS resume-matching engine.
 - **Tech Stack:** React 19, Node.js, Express 5, MongoDB, Google Gemini API, OpenRouter, Docker, NGINX, JWT, Zod
+- **Live Metrics & Traction:** 15+ registered users and 16+ interview sessions conducted (10+ completed full-length evaluations).
 - **Architecture & Reliability:** 
   - Layered architecture (routes, middleware, controllers, services) with JWT httpOnly cookie security and Zod schema validation.
   - Fault-tolerant AI pipeline: validates JSON output, retries transient failures, switches to lighter models upon quota exhaustion, and fails over to OpenRouter.
